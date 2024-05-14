@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+
+@font-face {
+  font-family: 'Nordic';
+  src: url('../../public/fonts/NORDIC\ ALTERNATIVE\ REGULAR.TTF');
+}
+
+@font-face {
+  font-family: 'Modeka';
+  src: url('../../public/fonts/MODEKA.OTF');
+}
+
+@font-face {
+  font-family: 'Polya';
+  src: url('../../public/fonts/POLYA.OTF');
+}
+
+p1{
+  font-family: 'Modeka';
+}
+
+
+
+/* NavBar */
+
+:root {
+  font-size: 16px;
+  font-family: 'Modeka';
+  --text-secondary: #f8f8f8;
+  --text-primary: #000000;
+  --bg-primary: #ffffff;
+  --bg-secondary: #490a5c;
+
+}
+
+body{
+  margin: 0;
+  padding: 0;
+}
+
+.navbar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 5rem;
+  width: 100vw;
+  position: fixed ;
+  /* background-color: var(--bg-primary); */
+  color: var(--text-secondary);
+  z-index: 2;
+}
+
+.navbar:hover{
+  transition: 500ms;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+
+  
+  
+}
+
+.navbar-nav{
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  margin-right: 0;
+
+}
+
+.nav-item{
+  height: 100%;
+  width: 5rem;
+  
+}
+
+.nav-item:last-child {
+  margin-left: auto;
+
+}
+
+.nav-link{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.link-icon{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* if you add images to the nav item, remove margin bottom from link-text styles*/
+
+.link-text{
+  margin-top: auto;
+  margin-bottom: auto; 
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  font-family: 'Modeka';
+}
+
+.nav-logo{
+  text-align: center;
+  font-family: 'Polya';
+  width: 100px;
+  height: auto;
+  margin: 0px 20px 0px 10px;
+}

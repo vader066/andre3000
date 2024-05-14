@@ -1,0 +1,11 @@
+.Hero {
+    height: 600px;
+    overflow: hidden;
+}
+
+/* styles for posts */
+
+.post{
+    display: inline-block;
+
+}
