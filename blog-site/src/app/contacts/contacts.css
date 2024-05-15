@@ -1,0 +1,69 @@
+
+.container{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.main{
+    /* margin-top: 60px; */
+    display: flex;
+    width: 100vw;
+    height: 600px;
+    background-color: blue;
+}
+
+.left-pane{
+    height: 100%;
+    position: relative;
+    background-color: red;
+    flex: 2;
+}
+
+.right-pane{
+    height: 100%;
+    background-color: pink;
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-rows: repeat(2, 1fr); 
+    gap: 20px; 
+    padding-top: 100px;
+    padding-left: 10px;
+    padding-bottom: 20px;
+}
+
+
+.contact{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.contact-title{
+    flex: 2;
+    background-color: brown;
+    
+    
+}
+.comment{
+    flex: 5;
+    background-color: violet;
+}
+.contact-link{
+    flex: 1;
+    background-color: peachpuff;
+}
+
+@media (max-width: 600px) {
+
+    .main{
+        flex-direction: column;
+    }
+
+    .left-pane{
+        flex: 4;
+    }
+
+}
+

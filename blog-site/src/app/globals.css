@@ -81,6 +81,12 @@ body{
   /* background-color: var(--bg-primary); */
   color: var(--text-secondary);
   z-index: 2;
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar.hidden {
+  opacity: 0;
+  transform: translate(0, -100%);
 }
 
 .navbar:hover{
