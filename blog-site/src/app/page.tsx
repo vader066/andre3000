@@ -1,6 +1,7 @@
 import Image from "next/image";
 import {NavBar} from "@/components/NavBar"
 import {ImagesSliderHero} from "@/components/ImagesSliderHero"
+import {ParallaxScrollDemo} from "@/components/ParalaxScrollDemo"
 import {Footer} from "@/components/Footer"
 import Post from "@/components/Post"
 import data from "../../public/pics"
@@ -21,16 +22,16 @@ export default function Home() {
 
 
   return (
-    <>
+    <div className="page grid grid-cols-1 min-h-screen">
       <NavBar/>
-      <ImagesSliderHero/>
-      {/* <Post img={"/pictures/2.jpg"}/> */}
-      {posts}
-      <main className="flex min-h-screen flex-col items-center justify-between p-24">
-        
-      </main>
+      <div className="home-main overflow-y-auto">
+          <ImagesSliderHero/>
+          <ParallaxScrollDemo/>
+      </div>
       <Footer/>
-    
-    </>
+
+      
+      {/* {posts} */}
+    </div>
 );
 }

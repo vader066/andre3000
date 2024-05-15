@@ -43,8 +43,7 @@ using https://thechrisellefactor.com/ for reference for the footer
 
 for the updates page look at these websites
 
-Here are some links to real websites with update pages on personal fashion blogs:
+Song of Style (Update category): https://shortyawards.com/8th/aimeesong
 
-Song of Style (Update category): https://shortyawards.com/8th/aimeesong - This update page lists recent blog posts with thumbnails.
-The Budget Fashionista (What's New section): https://www.thebudgetfashionista.com/ - This website has a dedicated "What's New" section that announces new blog posts and collaborations.
-Garner Style (Updates section): https://www.garnerstyle.com/ - This blog has a dedicated "Updates" section that features recent blog posts and personal stories.
+The Budget Fashionista (What's New section): https://www.thebudgetfashionista.com/ 
+Garner Style (Updates section): https://www.garnerstyle.com/ 

@@ -9,3 +9,14 @@
     display: inline-block;
 
 }
+.page{
+    display: grid;
+    grid-template-rows: auto auto 1fr auto; /* Adjust as needed */
+    min-height: 100vh; /* Set minimum height for viewport */
+
+}
+
+.home-main{
+}
+
+
