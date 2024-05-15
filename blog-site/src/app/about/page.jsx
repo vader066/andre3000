@@ -3,6 +3,18 @@ import {NavBar} from "@/components/NavBar"
 import {SparklesPreview} from "@/components/SparklesPreview"
 import {Footer} from "@/components/Footer"
 import "./about.css";
+
+
+function AboutTextSection(props) {
+  
+  return (
+    <div className="about-text-container">
+      <h1 className="about-text-header">{props.header }</h1>
+      <p className="about-text-body">{props.body}</p>
+    </div>
+    
+  );
+}
  
 export default function Home() {
   return (
@@ -21,10 +33,19 @@ export default function Home() {
         </div>
         <div className="about-right-panel">
           <div className="about-description">
-            <div className="inner-child">
-              <SparklesPreview Title="About Me"/>
+              <SparklesPreview
+                Title="About Me"
+                header="Isaac Anderson 3000"
+                body="I am a fashion model, with a Math degree. Beat that!"
+            />
+            <AboutTextSection
+              header="Isaac Anderson"
+              body="I am going to conquer fashion with my Mathematics degree"
+            
+            />
 
-            </div>
+            
+
 
           </div>
         </div>

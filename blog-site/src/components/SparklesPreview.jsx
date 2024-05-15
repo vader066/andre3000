@@ -6,7 +6,7 @@ export function SparklesPreview(props) {
   return (
 
 
-    <div class="w-full bg-black flex flex-col items-center justify-center overflow-hidden m-0 p-0">
+    <div class="w-full bg-black flex flex-col items-center justify-center overflow-hidden">
     <h1 class="text-center text-white relative z-20 font-bold">
       <span class="md:text-7xl text-3xl">{props.Title}</span>
       {/* <span class="hidden md:block lg:text-9xl">Aceternity</span> */}
@@ -29,11 +29,7 @@ export function SparklesPreview(props) {
 
         <div class="absolute inset-0 w-full h-full bg-black [mask-image:radial-gradient(350px_200px_at_top,transparent_20%,white)]"></div>
       </div>
-        <div className="about-text-container">
-          <h1 style={{ color: 'antiquewhite' }}>{props.header}</h1>
-        <p className="about-text-body">{props.body }</p>
         
-        </div>
   </div>
 
 
