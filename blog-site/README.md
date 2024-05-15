@@ -35,9 +35,16 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
 
+#1 FOR GALLERY USE THE PARALLAX GRID SCROLL FOR CERTAIN SECTIONS
 
-#1  FOR GALLERY USE THE PARALLAX GRID SCROLL FOR CERTAIN SECTIONS
+#2 FOR HERO SECTION USE IMAGE SLIDER
 
-#2  FOR HERO SECTION USE IMAGE SLIDER
+using https://thechrisellefactor.com/ for reference for the footer
 
-using https://thechrisellefactor.com/ for reference
+for the updates page look at these websites
+
+Here are some links to real websites with update pages on personal fashion blogs:
+
+Song of Style (Update category): https://shortyawards.com/8th/aimeesong - This update page lists recent blog posts with thumbnails.
+The Budget Fashionista (What's New section): https://www.thebudgetfashionista.com/ - This website has a dedicated "What's New" section that announces new blog posts and collaborations.
+Garner Style (Updates section): https://www.garnerstyle.com/ - This blog has a dedicated "Updates" section that features recent blog posts and personal stories.
