@@ -42,4 +42,9 @@
 
 .about-text-container{
     color: white;
+    font-size: large;
+}
+
+.about-text-header{
+    font-size: larger;
 }

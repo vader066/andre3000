@@ -10,7 +10,7 @@ function AboutTextSection(props) {
   return (
     <div className="about-text-container">
       <h1 className="about-text-header">{props.header }</h1>
-      <p className="about-text-body">{props.body}</p>
+      <p className="about-text-body">{props.body} Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus inventore tenetur sunt, recusandae laborum voluptates reprehenderit. Temporibus est minus impedit, necessitatibus dicta soluta dolores beatae a ea culpa excepturi asperiores? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam facilis nisi, corporis ullam exercitationem amet sit dolorum consequuntur dignissimos et accusamus eligendi iure in alias suscipit similique minima enim odio!</p>
     </div>
     
   );
@@ -25,8 +25,11 @@ export default function Home() {
           <div className="about-img">
             <Image
               fill={true}
-              src={'/pictures/5.jpg'}
+              src={'https://images.unsplash.com/photo-1715756612502-a67ed97280df?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'}
               alt="image"
+              objectFit="cover"
+              className="rounded-lg"
+
             
             />
           </div>
@@ -35,14 +38,11 @@ export default function Home() {
           <div className="about-description">
               <SparklesPreview
                 Title="About Me"
-                header="Isaac Anderson 3000"
-                body="I am a fashion model, with a Math degree. Beat that!"
-            />
-            <AboutTextSection
-              header="Isaac Anderson"
-              body="I am going to conquer fashion with my Mathematics degree"
-            
-            />
+              />
+              <AboutTextSection
+                header="Isaac Anderson"
+                body="I am going to conquer fashion with my Mathematics degree"
+              />
 
             
 
