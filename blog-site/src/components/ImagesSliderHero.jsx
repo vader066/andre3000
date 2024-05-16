@@ -29,7 +29,8 @@ export function ImagesSliderHero() {
           The hero section slideshow <br /> nobody asked for
         </motion.p>
         <button className="px-4 py-2 backdrop-blur-sm border bg-emerald-300/10 border-emerald-500/20 text-white mx-auto text-center rounded-full relative mt-4">
-          <span>Join now →</span>
+          <a href="mailto:humphreydonkor066@gmail.com"></a>
+          <span>Let's talk! →</span>
           <div className="absolute inset-x-0  h-px -bottom-px bg-gradient-to-r w-3/4 mx-auto from-transparent via-emerald-500 to-transparent" />
         </button>
       </motion.div>

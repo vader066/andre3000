@@ -22,13 +22,23 @@ export default function Home() {
 
 
   return (
-    <div className="page grid grid-cols-1 min-h-screen">
-      <NavBar/>
-      <div className="home-main overflow-y-auto">
-          <ImagesSliderHero/>
-          <ParallaxScrollDemo/>
+    <div className="container">
+      <div className="item1">
+        <NavBar/>
       </div>
-      <Footer/>
+
+      <div className="item2">
+        <ImagesSliderHero/>
+      </div>
+
+      <div className="item3">
+        <ParallaxScrollDemo/>
+      </div>
+      <div className="item4">
+        <Footer/>
+      </div>
+      {/* <div className="home-main overflow-y-auto">
+      </div> */}
 
       
       {/* {posts} */}

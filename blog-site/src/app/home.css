@@ -9,14 +9,39 @@
     display: inline-block;
 
 }
-.page{
+
+
+.container{
     display: grid;
-    grid-template-rows: auto auto 1fr auto; /* Adjust as needed */
-    min-height: 100vh; /* Set minimum height for viewport */
+    grid-template-columns: 1fr ;
+    grid-template-rows: 5rem 40rem 1fr 35rem;
+    grid-template-areas: 
+        'header'
+        'hero'
+        'gallery'
+        'footer'
+    ;
 
 }
 
-.home-main{
+.item1{
+    background-color: rgb(13, 13, 14);
+    grid-area: header;
+}
+
+.item2{
+    grid-area: hero;
+}
+
+.item3{
+    grid-area: gallery;
+} 
+
+.item4{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    grid-area: footer;
 }
 
 

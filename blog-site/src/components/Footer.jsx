@@ -32,6 +32,7 @@ export function Footer() {
         <>
             <div className = "footer" >
                 <div className="footerupper"></div>
+                <div className="separator"></div>
                 <div className="footerlower">
                     <div className="socials">
                         <ul className="socials-icons">

@@ -14,8 +14,8 @@ export const ParallaxScroll = ({
 }) => {
   const gridRef = useRef<any>(null);
   const { scrollYProgress } = useScroll({
-    container: gridRef, // remove this if your container is not fixed height
-    offset: ["start start", "end start"], // remove this if your container is not fixed height
+    // container: gridRef, // remove this if your container is not fixed height
+    // offset: ["start start", "end start"], // remove this if your container is not fixed height
   });
 
   const translateFirst = useTransform(scrollYProgress, [0, 1], [0, -200]);
@@ -28,15 +28,13 @@ export const ParallaxScroll = ({
   const secondPart = images.slice(third, 2 * third);
   const thirdPart = images.slice(2 * third);
 
-  // overflow-y-auto I took this from the className of the immediate div below
-
   return (
     <div
-      className={cn("h-[40rem] items-start w-full flex flex-col", className)}
+      className={cn("items-start w-full flex flex-col", className)}
       ref={gridRef}
     >
       <div
-        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-start  max-w-5xl mx-auto gap-10 py-40 px-10"
+        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-start  max-w-5xl mx-auto gap-10 py-40 px-10 grid-auto-flow-row"
         ref={gridRef}
       >
         <div className="grid gap-10">
