@@ -57,12 +57,12 @@ p1{
 /* NavBar */
 
 :root {
-  font-size: 16px;
+  font-size: 17px;
   font-family: 'Modeka';
   --text-secondary: #f8f8f8;
   --text-primary: #000000;
   --bg-primary: #ffffff;
-  --bg-secondary: #490a5c;
+  --bg-secondary: #181633;
 
 }
 
@@ -78,7 +78,7 @@ body{
   height: 5rem;
   width: 100vw;
   position: fixed ;
-  /* background-color: var(--bg-primary); */
+  /* background-color: var(--bg-secondary); */
   color: var(--text-secondary);
   z-index: 2;
   transition: all 0.3s ease-in-out;

@@ -1,8 +1,21 @@
+.about-background{
+    top: 0;
+    left: 0;
+    width: 100vw;
+    /* height: 500vh; */
+    background-image: url('/static/wallpaper/388261.jpg');
+    min-height: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
 .about-main{
     display: flex;
     width: 100vw;
     height: 500px;
-    background-color: black;
+    /* background-color: rgb(228, 218, 218); */
 
 }
 

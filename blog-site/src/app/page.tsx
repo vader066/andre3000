@@ -22,26 +22,28 @@ export default function Home() {
 
 
   return (
-    <div className="container">
-      <div className="item1">
-        <NavBar/>
-      </div>
+    <div className="background-container">
+      <div className="container">
+        <div className="item1">
+          <NavBar/>
+        </div>
 
-      <div className="item2">
-        <ImagesSliderHero/>
-      </div>
+        <div className="item2">
+          <ImagesSliderHero/>
+        </div>
 
-      <div className="item3">
-        <ParallaxScrollDemo/>
-      </div>
-      <div className="item4">
-        <Footer/>
-      </div>
-      {/* <div className="home-main overflow-y-auto">
-      </div> */}
+        <div className="item3">
+          <ParallaxScrollDemo/>
+        </div>
+        <div className="item4">
+          <Footer/>
+        </div>
+        {/* <div className="home-main overflow-y-auto">
+        </div> */}
 
-      
-      {/* {posts} */}
+        
+        {/* {posts} */}
+      </div>
     </div>
 );
 }

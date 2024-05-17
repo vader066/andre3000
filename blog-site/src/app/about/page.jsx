@@ -23,14 +23,14 @@ export default async function Home() {
   const profile = await getProfile();
 
   return (
-    <>
+    <div className="about-background">
       <NavBar/>
       <div className="about-main">
         <div className="about-left-panel">
           <div className="about-img">
             <Image
               fill={true}
-              src={'https://images.unsplash.com/photo-1715756612502-a67ed97280df?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'}
+              src={'https://images.unsplash.com/photo-1715440184646-0da47d6d88f4?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'}
               alt="image"
               objectFit="cover"
               className="rounded-lg"
@@ -60,6 +60,6 @@ export default async function Home() {
       {/* <main className="flex min-h-screen flex-col items-center justify-between p-24">
         
       </main> */}
-    </>
+    </div>
 );
 }

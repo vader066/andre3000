@@ -6,7 +6,7 @@ export function SparklesPreview(props) {
   return (
 
 
-    <div class="w-full bg-black flex flex-col items-center justify-center overflow-hidden">
+    <div class="w-full flex flex-col items-center justify-center overflow-hidden">
     <h1 class="text-center text-white relative z-20 font-bold">
       <span class="md:text-7xl text-3xl">{props.Title}</span>
       {/* <span class="hidden md:block lg:text-9xl">Aceternity</span> */}
@@ -24,10 +24,10 @@ export function SparklesPreview(props) {
         maxSize={1}
         particleDensity={1200}
         className="w-full h-full"
-        particleColor="#FFFFFF"
+        particleColor="#FFD700"
         />
-
-        <div class="absolute inset-0 w-full h-full bg-black [mask-image:radial-gradient(350px_200px_at_top,transparent_20%,white)]"></div>
+                                                {/* bg controls the background of sparkles */}
+        <div class="absolute inset-0 w-full h-full [mask-image:radial-gradient(350px_200px_at_top,transparent_20%,white)]"></div>
       </div>
         
   </div>
