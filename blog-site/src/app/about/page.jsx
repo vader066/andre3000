@@ -4,6 +4,8 @@ import {SparklesPreview} from "@/components/SparklesPreview"
 import {Footer} from "@/components/Footer"
 import "./about.css";
 
+import {getProfile} from '../../../sanity/sanity-utils'
+
 
 function AboutTextSection(props) {
   
@@ -16,7 +18,10 @@ function AboutTextSection(props) {
   );
 }
  
-export default function Home() {
+export default async function Home() {
+
+  const profile = await getProfile();
+
   return (
     <>
       <NavBar/>
@@ -40,8 +45,8 @@ export default function Home() {
                 Title="About Me"
               />
               <AboutTextSection
-                header="Isaac Anderson"
-                body="I am going to conquer fashion with my Mathematics degree"
+                header={profile.fullname}
+                body={profile.image}
               />
 
             
