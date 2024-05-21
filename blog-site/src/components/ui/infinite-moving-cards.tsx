@@ -75,52 +75,42 @@ export const InfiniteMovingCards = ({
     <div
       ref={containerRef}
       className={cn(
-        "scroller relative z-20  max-w-7xl overflow-hidden  [mask-image:linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]",
+        "scroller relative z-20 overflow-hidden  [mask-image:linear-gradient(to_right,transparent,white_20%,white_80%,transparent)]",
         className
       )}
     >
       <ul
         ref={scrollerRef}
         className={cn(
-          " flex shrink-0 gap-4 w-max flex-nowrap",
+          "flex gap-4 w-max flex-nowrap",
           start && "animate-scroll ",
           pauseOnHover && "hover:[animation-play-state:paused]"
         )}
       >
         {items.map((item, idx) => (
-          <li
-            className="relative max-h-350 rounded-2xl border border-b-0 flex-shrink-0 border-slate-700 overflow-hidden"
-            style={{
-              background:
-                "linear-gradient(180deg, var(--slate-800), var(--slate-900)",
-            }}
+          <div
+            className="rounded-2xl overflow-hidden"
             key={item.number}
           >
-            <Image
+
+            <img
               src={item.src}
-              height={200}
+              height={600}
               width={300}
-              // objectFit="cover"
               alt={item.alt}
+              style={{ objectFit: 'cover' }}
             />
-              {/* <blockquote>
-                <div
-                  aria-hidden="true"
-                  className="user-select-none -z-1 pointer-events-none absolute -left-0.5 -top-0.5 h-[calc(100%_+_4px)] w-[calc(100%_+_4px)]"
-                ></div>
-                <span className=" relative z-20 text-sm leading-[1.6] text-gray-100 font-normal">
-                </span>
-                <div className="relative z-20 mt-6 flex flex-row items-center">
-                  <span className="flex flex-col gap-1">
-                    <span className=" text-sm leading-[1.6] text-gray-400 font-normal">
-                      {item.src}
-                    </span>
-                    <span className=" text-sm leading-[1.6] text-gray-400 font-normal">
-                    </span>
-                  </span>
-                </div>
-              </blockquote> */}
-          </li>
+
+
+            {/* <Image
+              src={item.src}
+              height={400}
+              width={300}
+              // layout="fill"
+              // objectFit="contain"
+              alt={item.alt}
+            /> */}
+          </div>
         ))}
       </ul>
     </div>

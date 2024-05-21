@@ -31,7 +31,7 @@
     left: 0;
     width: 100vw;
     /* height: 500vh; */
-    background-image: url('/static/wallpaper/388261.jpg');
+    background-image: url('/static/wallpaper/background-main.jpg');
     min-height: 100%;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -44,7 +44,7 @@
 /* wallpaper */
 
 .item1{
-    background-color: #181633;
+    /* background-color: #181633; */
     grid-area: header;
 }
 
