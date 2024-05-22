@@ -4,7 +4,7 @@ import {NavBar} from "@/components/NavBar"
 import {Footer} from "@/components/Footer"
 import {WeeklyQuote} from "@/components/WeeklyQuote"
 import PaginationSection from "@/components/PaginatonSection"
-import "../home.css"
+import "./quotes.css"
 
 
 
@@ -59,14 +59,17 @@ export default async function Home({searchParams}:{searchParams: any}){
           <NavBar/>
         </div>
 
-        <div className="item2">
-          {posts}
-          <PaginationSection maxPage={postsNum} />
-        </div>
+        {/* <div className="item2">
+        </div> */}
 
         <div className="item3">
+          {posts}
         </div>
         <div className="item4">
+          <div className="pagin">
+            <PaginationSection maxPage={postsNum} />
+
+          </div>
           <Footer/>
         </div>
       </div>
