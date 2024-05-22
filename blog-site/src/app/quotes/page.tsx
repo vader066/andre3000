@@ -25,6 +25,7 @@ const getQuotes = async (lastPage: number = 0) => {
       _id,
       _createdAt,
       text,
+      highlight,
       "slug": slug.current
 
       }`
@@ -45,8 +46,8 @@ export default async function Home({searchParams}:{searchParams: any}){
   const posts = quotes.map((quote: { text: string; highlight: string; }) => {
     return(
       <WeeklyQuote
-        mainText={quote.text}
-        highlightText={quote.highlight}
+        mainText={quote.text + quote.highlight}
+        highlight={quote.highlight}
       />
     )
   })

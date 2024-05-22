@@ -60,9 +60,9 @@ p1{
   font-size: 17px;
   font-family: 'Modeka';
   --text-primary: #000000;
-  --text-secondary: #000000;
-  --bg-primary: #ffffff;
-  --bg-secondary: #bababe;
+  --text-secondary: #ffffff;
+  --bg-primary: #facda6;
+  --bg-secondary: #cf905b;
 
 }
 
@@ -79,7 +79,7 @@ body{
   width: 100vw;
   position: fixed ;
   background-color: var(--bg-primary);
-  color: var(--text-secondary);
+  color: var(--text-primary);
   z-index: 2;
   transition: all 0.3s ease-in-out;
 }
@@ -92,7 +92,7 @@ body{
 .navbar:hover{
   transition: 500ms;
   background-color: var(--bg-secondary);
-  color: var(--text-primary);
+  color: var(--text-secondary);
 
   
   

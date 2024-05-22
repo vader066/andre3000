@@ -21,6 +21,27 @@ export async function getProfile() {
     )
 }
 
+//home image gallery
+export async function gethomeImages() {
+    const client = createClient({
+        projectId: 'g8t2kdxu',
+        dataset: "production",
+        apiVersion: "2024-05-17"
+    })
+
+    return client.fetch(
+        groq`*[_type == "homeImages"] | order(_createdAt desc){
+
+            _id,
+            _createdAt,
+            "slug": slug.current,
+            "image": image.asset->url,
+        }`
+    )
+}
+
+
+//About Page data
 export async function getTest() {
     const client = createClient({
         projectId: 'g8t2kdxu',
@@ -44,8 +65,8 @@ export async function getTest() {
     )
 }
 
-
-export async function getQuotes() {
+// Text in image slider Hero
+export async function getHomeWelcomeText() {
     const client = createClient({
         projectId: 'g8t2kdxu',
         dataset: "production",
@@ -53,21 +74,24 @@ export async function getQuotes() {
     })
 
     return client.fetch(
-        groq`*[_type == "quotes"] | order(_createdAt desc)[$skip * $pageSize..($skip + $pageSize - 1)]{
+        groq`*[_type == "homeWelcomeText"][0]{
 
             _id,
             _createdAt,
-            text,
-            "slug": slug.current
-
+            topText,
+            bottomText,
+            "slug": slug.current,
         }`,
         // {},
-        // {next:{revalidate : 60}}
+        {next:{revalidate : 60}}
     )
 }
+
+
+
 
 // export const dynamic = "force-dynamic";
 
 
-const test = await getTest();
-console.log(test.fullname)
+// const test = await getTest();
+// console.log(test.fullname)

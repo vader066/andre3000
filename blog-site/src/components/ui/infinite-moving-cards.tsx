@@ -95,8 +95,7 @@ export const InfiniteMovingCards = ({
 
             <img
               src={item.src}
-              height={600}
-              width={300}
+
               alt={item.alt}
               style={{ objectFit: 'cover' }}
             />
