@@ -2,6 +2,7 @@ const test = {
     name: 'test',
     title: 'Test',
     type: 'document',
+    // liveEdit: true,
     fields: [
         {
             name: 'fullname',
@@ -34,8 +35,7 @@ const test = {
         {
             name: 'bio',
             title: 'Bio',
-            type: 'array',
-            of: [{type: 'block'}]
+            type: 'string',
         }
 
         

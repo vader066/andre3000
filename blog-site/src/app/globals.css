@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
+/* :root {
   --foreground-rgb: 0, 0, 0;
   --background-start-rgb: 214, 219, 220;
   --background-end-rgb: 255, 255, 255;
@@ -24,7 +24,7 @@ body {
       rgb(var(--background-end-rgb))
     )
     rgb(var(--background-start-rgb));
-}
+} */
 
 @layer utilities {
   .text-balance {
@@ -153,3 +153,23 @@ body{
   height: auto;
   margin: 0px 20px 0px 10px;
 }
+
+
+@media (max-width: 768px){
+
+  .navbar-nav{
+    font-size: 13px;
+    
+  }
+
+  .nav-item:last-child {
+    margin-left: 0px ;
+    margin-right: 5px;
+  
+  }
+  
+
+}
+
+
+

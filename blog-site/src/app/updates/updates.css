@@ -1,0 +1,165 @@
+:root{
+  --photoshoot-image-height: 15rem;
+  --photoshoot-image-width: 200px;
+  
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-template-rows: 5rem 40rem 1fr 35rem;
+    grid-template-areas: 
+        'header'
+        'hero'
+        'gallery'
+        'footer'
+    ;
+
+}
+
+
+/* wallpaper */
+.background-container {
+    top: 0;
+    left: 0;
+    width: 100vw;
+    background-image: url('/static/wallpaper/background2.jpg');
+    /* background-image: url('https://images.unsplash.com/photo-1597919926165-9a7a0829ecaa?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); */
+    min-height: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+  }
+/* wallpaper */
+
+
+.item1{
+    grid-area: header;
+}
+
+.item2{
+    grid-area: hero;
+}
+
+.item3{
+    grid-area: gallery;
+} 
+
+.item4{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    grid-area: footer;
+}
+
+.photoshoot-b{
+  width: auto;
+  position: relative; /* Enable relative positioning */
+  /* text-align: center; */
+  padding-bottom: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+
+
+.photoshoot-b:before {
+  content: ""; /* Empty content for the pseudo-element */
+  background-color: rgba(0, 0, 0, 0.5); /* Black background with 50% opacity (adjust color and opacity) */
+  position: absolute; /* Make it absolute positioned */
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0; /* Cover the entire div area */
+}
+
+.title{
+  font-size: 60px;
+  font-weight: bolder;
+  color: rgb(255, 255, 255);
+  padding-left: 5px;
+}
+
+.description{
+  font-size: 25px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  margin-bottom: 20px;
+  padding-left: 5px;
+}
+
+
+
+
+
+/* These are for the horizontal image scroll */
+
+body {
+    overflow-x: hidden;
+  }
+  
+  .app {
+    text-align: center;
+    max-width: 1200px;
+    margin: 10rem auto;
+  }
+  
+  /* all images */
+  /* .photoshoot {
+    max-width: var(--photoshoot-image-width);
+    height: var(--photoshoot-image-height);
+    object-fit: cover;
+    padding: 20px 10px;
+    cursor: pointer;
+    border-radius: 10%;
+  } */
+  
+  .banner-wrapper {
+    width: 100%;
+    /* height: var(--photoshoot-image-height); */
+    overflow: hidden;
+  }
+  
+  .banner-wrapper .wrapper {
+    display: flex;
+
+  }
+  
+  .banner-wrapper .wrapper .images {
+    display: flex; 
+  }
+    /* animation: swipe var(--speed) linear infinite;*/
+ 
+
+  
+ .banner-wrapper:hover .wrapper .images {
+    animation-play-state: paused;
+  }
+  
+  @keyframes swipe {
+    0% {
+      transform: translateX(0);
+    }
+  
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
+  @media (max-width: 768px){
+
+    .title{
+      font-size: 40px;
+      
+    }
+    
+    .description{
+      font-size: 20px;
+      
+    }
+  
+}
+
+
+
